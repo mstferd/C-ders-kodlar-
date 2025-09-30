@@ -1,0 +1,94 @@
+using System;
+
+public class Program
+{
+    static void Main()
+    {
+
+        //double a, b, c;
+        //Console.WriteLine("A kenarını giriniz: ");
+        //a = double.Parse(Console.ReadLine());
+
+        //Console.WriteLine("B kenarını giriniz: ");
+        //b = double.Parse(Console.ReadLine());
+
+        //// Pisagor teoremi ile hipotenüs hesaplama
+        //c = Math.Sqrt((a * a) + (b * b));
+
+        //// Sonucu ekrana yazdırma
+        //Console.WriteLine(c);
+        //Console.WriteLine($"Pisagorun Sonucu:{c}");
+
+        //Console.Read();
+
+        //-----------------------------------------------------
+
+        //// Kullanıcıdan gün seçimini al
+        //Console.WriteLine("Bir gün numarası giriniz (1-7):");
+        //int sayi=Convert.ToInt32(Console.ReadLine());
+
+        //// Seçilen numaraya göre günü belirt
+        //switch (sayi)
+        //{
+        //    case 1:
+        //        Console.WriteLine("Pazartesi");
+        //        break;
+        //    case 2:
+        //        Console.WriteLine("Salı");
+        //        break;
+        //    case 3:
+        //        Console.WriteLine("Çarşamba");
+        //        break;
+        //    case 4:
+        //        Console.WriteLine("Perşembe");
+        //        break;
+        //    case 5:
+        //        Console.WriteLine("Cuma");
+        //        break;
+        //    case 6:
+        //        Console.WriteLine("Cumartesi");
+        //        break;
+        //    case 7:
+        //        Console.WriteLine("Pazar");
+        //        break;
+        //    default:
+        //        // Burada aslında bu kısma gelmez çünkü doğrulama yapıldı
+        //        Console.WriteLine("Geçersiz bir seçenek.");
+        //        break;
+
+        // Programın hemen kapanmaması için kullanıcıdan bir tuşa basması istenir
+        //Console.WriteLine("Devam etmek için bir tuşa basın...");
+
+        //Console.ReadLine();
+
+        //---------------------------------------------------------------------------
+
+        //Console.Write("Bir sayı giriniz: ");
+        //int sayi = int.Parse(Console.ReadLine());
+
+        //Console.WriteLine($"{sayi} sayısına kadar olan asal sayılar:");
+
+        //for (int i = 2; i <= sayi; i++)
+        //{
+        //    bool asal = true;
+
+        //    for (int j = 2; j < i; j++)
+        //    {
+        //        if (i % j == 0)
+        //        {
+        //            asal = false;
+        //            break;
+        //        }
+        //    }
+
+        //    if (asal)
+        //    {
+        //        Console.Write(i + " ");
+        //    }
+
+        //------------------------------------------------------------------------------
+
+
+    }
+
+}
